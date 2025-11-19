@@ -1,1 +1,12 @@
-body { font-size: 100px; }
+body {
+    font-family: Tahoma, Verdana, "MS Sans Serif", sans-serif;
+    margin: 20px;  /* adds space at top */
+    color: #000000;
+    text-align: left;
+
+    cursor: url('cursor.png'), auto;
+
+    background-image: url('background.jpeg');
+    background-repeat: repeat;
+
+}
